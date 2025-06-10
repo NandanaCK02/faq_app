@@ -3,7 +3,7 @@
 client_id = "bbfc0f2e8cc26abea770b49513431670"
 name = "faq"
 handle = "faq-101"
-application_url = "https://coalition-scared-terrace-sunrise.trycloudflare.com"
+application_url = "https://cancel-paul-heel-o.trycloudflare.com"
 embedded = true
 
 [build]
@@ -27,9 +27,9 @@ scopes = "read_products, write_products, read_content, read_themes, read_invento
 
 [auth]
 redirect_urls = [
-  "https://coalition-scared-terrace-sunrise.trycloudflare.com/auth/callback",
-  "https://coalition-scared-terrace-sunrise.trycloudflare.com/auth/shopify/callback",
-  "https://coalition-scared-terrace-sunrise.trycloudflare.com/api/auth/callback"
+  "https://cancel-paul-heel-o.trycloudflare.com/auth/callback",
+  "https://cancel-paul-heel-o.trycloudflare.com/auth/shopify/callback",
+  "https://cancel-paul-heel-o.trycloudflare.com/api/auth/callback"
 ]
 
 [pos]
